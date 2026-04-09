@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movie App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎬 Movie Recommendation App</h1>
+
+<form id="movieForm">
+  <input id="title" placeholder="Title" required>
+  <input id="genre" placeholder="Genre" required>
+  <input id="rating" type="number" placeholder="Rating (1-5)" required>
+  
+  <select id="recommendation">
+    <option value="true">Recommend</option>
+    <option value="false">Not Recommend</option>
+  </select>
+
+  <button type="submit">Add Movie</button>
+</form>
+
+<br>
+
+<input id="filterRating" placeholder="Filter by rating">
+<button onclick="filterMovies()">Filter</button>
+
+<ul id="movieList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
